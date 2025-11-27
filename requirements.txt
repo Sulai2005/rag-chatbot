@@ -1,0 +1,6 @@
+google-generativeai>=0.7.0
+python-dotenv
+rich
+streamlit
+openai
+
